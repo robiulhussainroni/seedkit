@@ -27,8 +27,8 @@ mongoose
   .then(async () => {
     console.log("DB connection successful!");
     // Command line arguments to determine whether to import or delete data
-    if (process.argv[2] === "--import") importData();
-    if (process.argv[2] === "--delete") deleteData();
+    if (process.argv[2] === "--import") await importData();
+    if (process.argv[2] === "--delete") await deleteData();
     if (process.argv[2] !== "--import" && process.argv[2] !== "--delete") {
       console.log(
         "Please provide a valid argument: --import to import data or --delete to delete data.",
@@ -50,10 +50,10 @@ const importData = async () => {
   try {
     await Testmodel.create(testData);
     console.log("Data successfully imported!");
+    process.exit(0);
   } catch (err) {
     console.error("Error importing data:", err);
-  } finally {
-    process.exit(0);
+    process.exit(1);
   }
 };
 
@@ -62,9 +62,9 @@ const deleteData = async () => {
   try {
     await Testmodel.deleteMany();
     console.log("Data successfully deleted!");
+    process.exit(0);
   } catch (err) {
     console.error("Error deleting data:", err);
-  } finally {
     process.exit(1);
   }
 };
