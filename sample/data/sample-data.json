@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Wireless Keyboard",
+    "description": "A compact wireless keyboard",
+    "price": 49.99,
+    "isActive": true
+  },
+  {
+    "name": "USB-C Hub",
+    "description": "A multiport USB-C adapter",
+    "price": 29.5,
+    "isActive": true
+  },
+  {
+    "name": "Laptop Stand",
+    "description": "An adjustable aluminum laptop stand",
+    "price": 39.99,
+    "isActive": false
+  },
+  {
+    "name": "Mechanical Mouse",
+    "description": "An ergonomic mechanical mouse",
+    "price": 59.99
+  },
+  {
+    "name": "Monitor Light",
+    "description": "An LED light bar for desktop monitors",
+    "price": 34.99,
+    "isActive": true
+  }
+]

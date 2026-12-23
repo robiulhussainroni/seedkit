@@ -12,9 +12,13 @@
   },
   "license": "ISC",
   "author": "RH Roni",
-  "type": "mjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongoose": "^9.13.6"
   }
 }
