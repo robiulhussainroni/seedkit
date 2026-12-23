@@ -1,0 +1,20 @@
+{
+  "name": "seedkit",
+  "version": "1.0.0",
+  "description": "A toolkit for importing and deleting database data using Mongoose",
+  "homepage": "https://github.com/robiulhussainroni/seedkit#readme",
+  "bugs": {
+    "url": "https://github.com/robiulhussainroni/seedkit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robiulhussainroni/seedkit.git"
+  },
+  "license": "ISC",
+  "author": "RH Roni",
+  "type": "mjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
